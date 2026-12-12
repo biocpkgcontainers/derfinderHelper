@@ -31,8 +31,9 @@ Description: Helper package for speeding up the derfinder package when using
     derfinder package when running the F-statistics calculation in parallel.
 License: Artistic-2.0
 LazyData: false
-URL: https://github.com/leekgroup/derfinderHelper
-BugReports: https://support.bioconductor.org/t/derfinderHelper
+URL: https://github.com/leekgroup/derfinderHelper,
+    https://leekgroup.github.io/derfinderHelper/
+BugReports: https://support.bioconductor.org/tag/derfinderHelper
 biocViews: DifferentialExpression, Sequencing, RNASeq, Software, ImmunoOncology
 RoxygenNote: 7.2.3
 Encoding: UTF-8
